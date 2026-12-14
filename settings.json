@@ -1,13 +1,13 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "DarkZyroxBot1.0",
+    "username": "afkbot",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "DarkZyroxBot1.0",
-    "port": 27778,
+    "ip": "TITTLEMC.aternos.me",
+    "port": ,62857
     "version": "1.20.1",
     "try-creative": false
   },
